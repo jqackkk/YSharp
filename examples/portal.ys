@@ -1,0 +1,25 @@
+' portal.ys - Main Y# Portal Example
+IMPORT "users.ysm"
+IMPORT "schedules.ysm"
+
+STORE VALID AS INTEGER
+STORE UID AS INTEGER
+
+PRINT "=== Y# Portal ==="
+PRINT "1. Check User Access"
+PRINT "2. View Schedule"
+PRINT "3. Exit"
+
+FOR CASE 1-3 WHERE:
+    INPUT "Select option (1-3): ", VALID
+    CASE 1
+        INPUT "Enter your user ID: ", UID
+        CALL GREET_USER(UID)
+    CASE 2
+        INPUT "Enter schedule slot (1-2): ", UID
+        CALL SHOW_SCHEDULE(UID)
+    CASE 3
+        PRINT "Goodbye!"
+    CASE ELSE
+        PRINT "Invalid option: ", VALID
+LOOP UNTIL VALID = 3

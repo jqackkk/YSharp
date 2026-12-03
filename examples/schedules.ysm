@@ -1,0 +1,11 @@
+' schedules.ysm - Schedule module for Y#
+
+SUB SHOW_SCHEDULE(slot AS INTEGER)
+    IF slot = 1 THEN
+        PRINT "Schedule 1: Morning Standup at 9:00 AM"
+    ELSEIF slot = 2 THEN
+        PRINT "Schedule 2: Compiler Review at 2:00 PM"
+    ELSE
+        PRINT "No schedule found for slot ", slot
+    END IF
+END SUB

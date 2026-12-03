@@ -1,0 +1,50 @@
+' suite.ys - Comprehensive Y# Compiler Test Suite
+IMPORT "math_mod.ysm"
+
+STORE X AS INTEGER = 10
+STORE Y AS INTEGER = 3
+STORE I AS INTEGER
+STORE ACC AS INTEGER = 0
+
+' Arithmetic & Precedence
+PRINT "arith:", X + Y * 2, ",", (X + Y) * 2, ",", X / Y, ",", X MOD Y, ",", -Y + 5
+
+' Constants & Recursive FUNC
+PRINT "magic:", MAGIC
+PRINT "fact5:", FACT(5)
+
+' SUB call
+CALL PRINT_PAIR(7, 9)
+
+' WHILE loop
+I = 1
+WHILE I <= 3
+    ACC = ACC + I
+    I = I + 1
+END WHILE
+PRINT "while:", ACC
+
+' FOR + EXIT FOR
+ACC = 0
+FOR I = 1 TO 10
+    IF I = 5 THEN
+        EXIT FOR
+    END IF
+    ACC = ACC + I
+NEXT I
+PRINT "for_exit:", ACC
+
+' SELECT CASE
+SELECT CASE 2
+    CASE 1
+        PRINT "sel:1"
+    CASE 2
+        PRINT "sel:2"
+    CASE ELSE
+        PRINT "sel:else"
+END SELECT
+
+' Logical operators
+IF (X > 5 AND Y = 3) OR NOT (X = 10) THEN
+    PRINT "logic:ok"
+END IF

@@ -6,10 +6,10 @@ Y# bridges clean, readable BASIC-style syntax with native performance. Write com
 
 ---
 
-## Highlights
+## ✨ Highlights
 
 - **Forth-Powered Compiler**: Built from scratch in ANS Forth / Gforth (`src/*.fs`) — no C in the compiler.
-- **Two File Extensions**:
+- **Two File Extensions, Clear Roles**:
   - **`.ys`** — Main Y# source files (and the 3 interconnected app files: `app.ys`, `backend.ys`, `styles.ys`).
   - **`.ysm`** — Reusable Y# modules (`IMPORT "module.ysm"`) that `.ys` files pull functions, subroutines, and constants from.
 - **Native CLI Binaries**: Compiles `.ys` + `.ysm` directly to ARM64 Mach-O assembly (`.s`), assembled and linked with `as` and `ld`.
@@ -20,7 +20,7 @@ Y# bridges clean, readable BASIC-style syntax with native performance. Write com
 
 ---
 
-## Quick Start
+## 🚀 Quick Start
 
 ### Prerequisites
 

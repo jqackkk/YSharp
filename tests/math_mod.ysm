@@ -1,0 +1,14 @@
+' math_mod.ysm - Module for testing recursive FUNC, SUB, and CONST
+
+CONST MAGIC = 42
+
+FUNC FACT(n AS INTEGER) AS INTEGER
+    IF n <= 1 THEN
+        RETURN 1
+    END IF
+    RETURN n * FACT(n - 1)
+END FUNC
+
+SUB PRINT_PAIR(a AS INTEGER, b AS INTEGER)
+    PRINT a, ":", b
+END SUB

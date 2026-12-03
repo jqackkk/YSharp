@@ -1,0 +1,24 @@
+' demo.ys - Comprehensive Y# Feature Demo
+IMPORT "users.ysm"
+
+CONST VERSION = 1
+STORE I AS INTEGER
+STORE SUM AS INTEGER = 0
+STORE NAME AS STRING
+
+PRINT "Y# Demo v", VERSION
+INPUT "Enter your name: ", NAME
+IF NAME = "Y#" THEN
+    PRINT "Awesome language!"
+ELSE
+    PRINT "Hello, ", NAME, "!"
+END IF
+
+FOR I = 1 TO 5 STEP 1
+    SUM = SUM + I
+NEXT I
+PRINT "Sum 1..5 = ", SUM
+
+IF IS_VALID_USER(1234) = 1 THEN
+    PRINT "1234 is valid!"
+END IF

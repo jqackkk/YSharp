@@ -1,0 +1,19 @@
+| backend.ys - Live events, sign-ins, and stored data
+IMPORT "helpers.ysm"
+
+STORE CURRENT_USER AS STRING = "Guest"
+STORE LOGIN_COUNT AS INTEGER = 0
+STORE STATUS_MSG AS STRING = "Ready"
+
+SUB SIGN_IN()
+    LOGIN_COUNT = LOGIN_COUNT + 1
+    IF LOGIN_COUNT > MAX_LOGINS THEN
+        STATUS_MSG = "Too many attempts"
+    ELSE
+        STATUS_MSG = "Signed in"
+    END IF
+END SUB
+
+SUB REFRESH_DATA()
+    STATUS_MSG = "Refreshed"
+END SUB

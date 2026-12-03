@@ -1,0 +1,17 @@
+SET WINDOW SIZE AS 80x35
+
+| This is a comment. Below is how each part of the app should compile universally. 
+
+FOR SIDEBAR WHERE:
+    CASE "Files" AS LINK
+        DISPLAY:
+        TITLE "Files" | This shows a title.
+        DIVIDER
+        SEGMENTED_LIST: | A list like Finder does them, with alternating row colors.
+            PULL FROM /Users/jackdavenport/Downloads | This fetches live information from a specified path.
+    CASE "Apps" AS LINK
+        DISPLAY: | This tells the app to show a new panel in the viewpane (not the sidebar).
+        TITLE "Apps"
+        DIVIDER | A divider from the title below.
+        GRID: | A grid, like in the Applications folder or like Launchpad.
+            PULL FROM /Applications

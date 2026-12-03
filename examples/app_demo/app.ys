@@ -1,0 +1,23 @@
+| app.ys - Main UI layout referencing styles.ys and backend.ys
+
+FOR SIDEBAR WHERE:
+    CASE "Files" AS LINK
+        DISPLAY:
+        TITLE "Files"
+        DIVIDER
+        SEGMENTED_LIST:
+            PULL FROM /Users/jackdavenport/Downloads
+    CASE "Apps" AS LINK
+        DISPLAY:
+        TITLE "Apps"
+        DIVIDER
+        GRID:
+            PULL FROM /Applications
+    CASE "Account" AS LINK
+        DISPLAY:
+        TITLE "Account & Events"
+        DIVIDER
+        TEXT "Sign in or trigger a live backend event:"
+        INPUT "Username" INTO CURRENT_USER
+        BUTTON "Sign In" ON CLICK CALL SIGN_IN()
+        BUTTON "Refresh" ON CLICK CALL REFRESH_DATA()

@@ -1,0 +1,21 @@
+' users.ysm - User authentication module for Y#
+
+CONST ADMIN_ID = 1234
+CONST GUEST_ID = 5678
+
+FUNC IS_VALID_USER(uid AS INTEGER) AS INTEGER
+    IF uid = ADMIN_ID OR uid = GUEST_ID THEN
+        RETURN 1
+    END IF
+    RETURN 0
+END FUNC
+
+SUB GREET_USER(uid AS INTEGER)
+    IF uid = ADMIN_ID THEN
+        PRINT "Access granted. Welcome, Admin (1234)!"
+    ELSEIF uid = GUEST_ID THEN
+        PRINT "Access granted. Welcome, Guest (5678)!"
+    ELSE
+        PRINT "Access denied. Invalid user ID."
+    END IF
+END SUB

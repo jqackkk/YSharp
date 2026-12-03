@@ -1,0 +1,12 @@
+# Compiled binaries & build artifacts
+*.s
+*.o
+*.swift
+*.vala
+*.cs
+ExampleCode/app
+examples/demo
+examples/portal
+examples/app_demo/app_mac
+tests/suite
+.DS_Store

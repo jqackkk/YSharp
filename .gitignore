@@ -10,3 +10,4 @@ examples/portal
 examples/app_demo/app_mac
 tests/suite
 .DS_Store
+TestCode/

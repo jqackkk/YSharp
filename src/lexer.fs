@@ -22,6 +22,7 @@
 17 constant TOK-RPAREN
 18 constant TOK-COMMA
 19 constant TOK-COLON
+20 constant TOK-DOT
 
 \ Current source buffer state
 0 value src-buf
@@ -182,6 +183,7 @@ create str-scratch 4096 allot
   c [char] ) = if advance-char TOK-RPAREN to tok-type exit then
   c [char] , = if advance-char TOK-COMMA to tok-type exit then
   c [char] : = if advance-char TOK-COLON to tok-type exit then
+  c [char] . = if advance-char TOK-DOT   to tok-type exit then
   c [char] = = if advance-char TOK-EQ to tok-type exit then
 
   c [char] < = if

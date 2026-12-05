@@ -9,9 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jqackkk/YSharp">
-    <img src="https://img.shields.io/badge/Compiler-Forth%20(gforth)-F75590?style=flat-square&logo=gnu&logoColor=white" alt="Compiler: Forth" />
-  </a>
+  <img src="https://img.shields.io/badge/Compiler-Forth%20(gforth)-F75590?style=flat-square&logo=gnu&logoColor=white" alt="Compiler: Forth" />
   <img src="https://img.shields.io/badge/Extensions-.ys%20%7C%20.ysm-2b2d42?style=flat-square" alt="Extensions: .ys | .ysm" />
   <img src="https://img.shields.io/badge/CLI-ARM64%20Native-0f172a?style=flat-square&logo=arm&logoColor=white" alt="CLI: ARM64 Native" />
   <img src="https://img.shields.io/badge/macOS-Swift%20%2F%20SwiftUI-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS: Swift / SwiftUI" />
